@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Solomon Khalili
 
-<!--
-**SolomonKhalili/SolomonKhalili** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Freelance developer based in New York. I build websites, Shopify stores, Mac and iPhone apps, and data projects, mostly around sports.
 
-Here are some ideas to get you started:
+## Featured project
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### [NBA Touch Bar Scores](https://github.com/SolomonKhalili/nba-touchbar-scores)
+
+Tonight's NBA games, live on your MacBook Pro's Touch Bar: team logos, live clock and score, live games first, and a gold flash on every basket. Free and open source, written in Swift.
+
+[Website](https://solomonkhalili.github.io/nba-touchbar-scores/) · [Install it](https://github.com/SolomonKhalili/nba-touchbar-scores#install)
+
+## More
+
+See all my public projects on the [Repositories tab](https://github.com/SolomonKhalili?tab=repositories).
